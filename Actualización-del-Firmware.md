@@ -1,4 +1,4 @@
-Si estás usando un dispositivo Wi Terminal por primera vez, es necesario borrar el firmware inicial y actualizar a la última versión. Para ello, se usará la herramienta ambd_flash_tool la cual se encargará de realizar todo este proceso.
+Si estás usando un dispositivo Wi Terminal por primera vez, es necesario borrar el firmware inicial y actualizar a la última versión. Para ello, se usará la herramienta ambd_flash_tool la cual se encargará de realizar todo este proceso. Si eres usuario de Windows, sigue los siguientes pasos:
 ## Paso 1:  Eliminar el firmware de fábrica 
 Ejecute los siguientes comandos dentro de Windows PowerShell
 
@@ -8,17 +8,17 @@ Ejecute los siguientes comandos dentro de Windows PowerShell
 
 `cd ambd_flash_tool`
 
-Luego de ejecutar estos comandos se debe de conectar el dispositivo Wio Terminal al PC y se debe de encender. Finalmente ejecutamos los siguientes comandos:
+Luego, conecta el dispositivo Wio Terminal al PC y enciéndelo. Finalmente, ejecuta el siguiente comando:
 
 `.\ambd_flash_tool.exe erase`
 
 ## Paso 2:  Actualizar el firmware 
-Dentro del directorio ambd_flash_tool ejecutar el siguiente comando:
+Dentro del directorio ambd_flash_tool:
 
 `.\ambd_flash_tool.exe flash`
 
 ## Paso 3: Comprobar la última versión 
-Desde Arduino, ejecutamos el siguiente código:
+Desde Arduino, podemos usar el siguiente código para validar que se ha actualizado a la última versión correctamente:
 
 ```
 #include "rpcWiFi.h"
