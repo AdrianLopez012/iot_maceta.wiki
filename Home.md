@@ -1,2 +1,3 @@
-Welcome to the iot_maceta wiki!
-hola :D
+### Bienvenidos a la Wiki del Smart Garden (Proyecto IoT)
+
+Esta Wiki está diseñada para guiarte en la creación de un jardín inteligente utilizando tecnologías IoT. Aquí encontrarás información teórica y práctica sobre el uso de sensores de temperatura, humedad y luz, así como la integración de microcontroladores para el monitoreo de condiciones ambientales. Recuerda que es importante es importante complementar la lectura con la experimentación y pruebas en tu propio proyecto.
