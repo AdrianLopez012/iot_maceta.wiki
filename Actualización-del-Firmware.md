@@ -1,7 +1,14 @@
 Si estás usando un dispositivo Wi Terminal por primera vez, es necesario borrar el firmware inicial y actualizar a la última versión. Para ello, se usará la herramienta ambd_flash_tool la cual se encargará de realizar todo este proceso.
 ## Paso 1:  Eliminar el firmware de fábrica 
 Ejecute los siguientes comandos dentro de Windows PowerShell
-`cd ~`
+
+`
+***
+cd ~
+***
+`
+
+
 `git clone https://github.com/Seeed-Studio/ambd_flash_tool`
 `cd ambd_flash_tool`
 Luego de ejecutar estos comandos se debe de conectar el dispositivo Wio Terminal al PC y se debe de encender. Finalmente ejecutamos los siguientes comandos:
