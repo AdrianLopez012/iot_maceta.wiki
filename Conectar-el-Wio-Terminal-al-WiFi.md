@@ -8,7 +8,7 @@
   <img 
     src="https://github.com/user-attachments/assets/d5b4be76-9543-485c-a1d9-d1ebd39478f8" 
     width="600" 
-    alt="Configuración del Wio Terminal"
+    alt=""
   >
 </a>
 
