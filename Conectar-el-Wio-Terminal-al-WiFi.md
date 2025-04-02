@@ -4,7 +4,13 @@
 * Paso 3: En el buscador de **Boards Manager** buscamos la palabra clave **`wio terminal`**.
 * Paso 4: Nos aseguramos de tener la última versión instalada. Le hacemos click a al botón de **`select version`** y le damos a **Install**. Si en caso ya tengamos la última versión nos paracerá la opción de **Remove**, no será necesario hacer alguna acción.
 
-![image](https://github.com/user-attachments/assets/d5b4be76-9543-485c-a1d9-d1ebd39478f8)
+<a href="https://github.com/user-attachments/assets/d5b4be76-9543-485c-a1d9-d1ebd39478f8" target="_blank">
+  <img 
+    src="https://github.com/user-attachments/assets/d5b4be76-9543-485c-a1d9-d1ebd39478f8" 
+    width="600" 
+    alt="Configuración del Wio Terminal"
+  >
+</a>
 
 ## 📌 Nota importante
 > * Tener la versión final es fundamental debido a que versiones antiguas al core podrían causar errores como **`'rpcWiFi.h' not found`**.
