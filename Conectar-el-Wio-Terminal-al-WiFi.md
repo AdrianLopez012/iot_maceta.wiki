@@ -13,7 +13,7 @@
   </a>
 </div>
 
-## 📌 Nota importante
+### 📌 Nota importante
 > * Tener la versión final es fundamental debido a que versiones antiguas al core podrían causar errores como **`'rpcWiFi.h' not found`**.
 
 
