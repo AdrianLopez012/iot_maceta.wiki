@@ -38,20 +38,5 @@ Para tener la conectividad inalámbrica tendremos que instalar las bibliotecas n
 
 ***
 
-### Paso 4
-Accede al siguiente link https://github.com/SeeedJP/wioterminal-aziot-example/releases y descarga el archivo **[wioterminal-aziot-example.uf2](https://github.com/SeeedJP/wioterminal-aziot-example/releases/download/0.14/wioterminal-aziot-example.uf2)** de la versión 0.14
 
-### Paso 5
-
-Conecta el dispositivo Wio Terminal al PC con el cable USB y accede al modo bootloader de la siguiente forma:
-
-
-![image](https://github.com/user-attachments/assets/04e2f0be-9478-4d1e-b63d-7cdf420dcb32)
-
-
-### Paso 6
-
-Copia el archivo descargado dentro de la unidad de almacenamiento llamada Arduino
-
-![image](https://github.com/user-attachments/assets/742e9246-0f02-4531-93eb-6ba978203370)
 
