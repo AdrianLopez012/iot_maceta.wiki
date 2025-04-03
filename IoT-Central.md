@@ -36,4 +36,4 @@ Dentro de la pestaña **permisos**, seleccionar **Grupos de conexión de disposi
 ![image](https://github.com/user-attachments/assets/147911db-14f8-40dd-b9cc-42ed8091080d)
 
 ### Paso 8
-Copia la **clave principal** y el **Ámbito de ID** y procede con la configuración del WiFi
+Copia la **clave principal** y el **Ámbito de ID** y procede con la [configuración del WiFi](https://github.com/AdrianLopez012/iot_maceta/wiki/Conectar-el-Wio-Terminal-al-WiFi)
