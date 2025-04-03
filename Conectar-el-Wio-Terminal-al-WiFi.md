@@ -34,6 +34,6 @@ Para tener la conectividad inalámbrica tendremos que instalar las bibliotecas n
 </div>
 
 ### 📌 Nota importante
-> * Tener la versión final de **seeed rpcwifi** es suficiente porque al instalar sus dependencias **`'Seeed Arduino fs - Seeed Arduino sfud - Seeed Arduino rpcUnified - Seeed_Arduino_mbedtls`**.
+> * Tener la versión final de **seeed rpcwifi** es suficiente porque al instalar sus dependencias **`'Seeed Arduino fs - Seeed Arduino sfud - Seeed Arduino rpcUnified - Seeed_Arduino_mbedtls`** tenemos todo lo necesario para hacer las conexiones inalámbricas.
 
 ***
