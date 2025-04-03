@@ -30,5 +30,10 @@ Copia el archivo descargado dentro de la unidad de almacenamiento llamada Arduin
 
 ![image](https://github.com/user-attachments/assets/742e9246-0f02-4531-93eb-6ba978203370)
 
+### Paso 7
+Dentro de la pestaña **permisos**, seleccionar **Grupos de conexión de dispositivos** y selecciona SAS-IoT-Devices
 
+![image](https://github.com/user-attachments/assets/147911db-14f8-40dd-b9cc-42ed8091080d)
 
+### Paso 8
+Copia la **clave principal** y el **Ámbito de ID** y procede con la configuración del WiFi
