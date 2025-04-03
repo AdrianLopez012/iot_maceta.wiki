@@ -3,4 +3,4 @@ Bienvenidos a la Wiki del Smart Garden, la cual está diseñada para guiarte en 
 Para el desarrollo del proyecto puedes seguir los siguientes pasos: 
 1. [Actualización del firmware](https://github.com/AdrianLopez012/iot_maceta/wiki/Actualizaci%C3%B3n-del-Firmware)
 2. Conectar el Wio Terminal al WiFi
-3. IoT Central 
+3. [IoT Central](https://github.com/AdrianLopez012/iot_maceta/wiki/IoT-Central)
