@@ -22,7 +22,7 @@ Para tener la conectividad inalámbrica tendremos que instalar las bibliotecas n
 * Paso 1: Abrir el **IDE de Arduino**.
 * Paso 2: Una vez en el IDE de Arduino nos dirigimos a **`Sketch > Include Library > Manage Libraries`**.  
 * Paso 3: En el buscador de **Manage Libraries** escribimos la palabra clave **`seeed rpcwifi`**.
-* Paso 4: Instalamos la última versión de **`seeed rpcwifi`**, al darle a la opción **Install** nos mencionarán si queremos instalar otras librerías con como dependencias. Le damos a **Install All**.
+* Paso 4: Instalamos la última versión de **`seeed rpcwifi`**, al darle a la opción **Install** nos mencionarán si queremos instalar otras librerías como dependencias. Le damos a **Install All**.
 
 <div align="center">
   <a href="https://github.com/user-attachments/assets/b4ec07ae-e290-4aee-a404-fe57ff4ace2b" target="_blank">
