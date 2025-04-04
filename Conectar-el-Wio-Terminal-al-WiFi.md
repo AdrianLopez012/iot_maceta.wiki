@@ -40,7 +40,7 @@ Para tener la conectividad inalámbrica tendremos que instalar las bibliotecas n
 ## Interacción con la funciones de wifi 
 
 ### 🛎️ Ten en cuenta lo siguiente
-> Usted puede ir directamente a la sección de **Thema** debido a que las secciones de **Escaneo de redes wifi** y **Conexión con red wifi disponible** son partes informativas para que usted tenga en cuenta las funcionalidades de escaneo y conectividad que nos provee **Wio Terminal**.
+> Usted puede ir directamente a la sección de **Configuración WIFI AZURE IoT Central** debido a que las secciones de **Escaneo de redes wifi** y **Conexión con red wifi disponible** son partes informativas para que usted tenga en cuenta las funcionalidades de escaneo y conectividad que nos provee **Wio Terminal**.
 ***
 
 ### Escaneo de redes wifi 
@@ -123,3 +123,6 @@ void loop() {
   </a>
 </div>
 
+## Conexión con red wifi disponible
+
+## Configuración WIFI AZURE IoT Central
