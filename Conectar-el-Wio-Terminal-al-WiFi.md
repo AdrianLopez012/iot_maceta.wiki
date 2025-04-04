@@ -125,4 +125,71 @@ void loop() {
 
 ## Conexión con red wifi disponible
 
+* Paso 1: Abrir el **IDE de Arduino** y nos dirigimos a **`File > New sketch`** y pegamos el siguiente código.
+```cpp
+#include "rpcWiFi.h" // Inclusión de la librería rpcWifi.h
+
+const char* ssid = "nombreDeTuRed";
+const char* password =  "contrasenaDetuRed";
+
+void setup() {
+    Serial.begin(115200); // 115200 en baudios.
+    while(!Serial); // Espera a que el puerto serial este listo.
+
+    WiFi.mode(WIFI_STA); // (Importante) La opción de WIFI_STA pone a nuestro dispositivo en modo cliente(modo de estación).
+    WiFi.disconnect(); // Esta parte del comando es opcional pero lo sugiero porque se desconecta de otras redes previas que fueron utilizadas.
+
+    Serial.println("Conexión a WiFi..");
+    WiFi.begin(ssid, password);
+
+    // Si la red no recibe el estado de WL_CONNECTED entonces se mantendrá un bucle hasta que se establezca la conexión
+    while (WiFi.status() != WL_CONNECTED) {
+        delay(500);
+        Serial.println("Conexión a WiFi..");
+        WiFi.begin(ssid, password);
+    }
+    Serial.println("Conectado a la red WiFi");
+    Serial.print("Dirección IP: ");
+    Serial.println (WiFi.localIP()); // Imprime a la dirección IP asignado al dispostivo(wio terminal)
+    }
+
+void loop() {
+
+}
+```
+
+* Paso 2: Luego de pegar el código verificamos que el dispositivo wio terminal esté seleccionado. Una vez esté lista la verificación le hacemos un click a **`Verify > Upload`**.
+
+<div align="center">
+  <a href="https://github.com/user-attachments/assets/ec424154-e6aa-4578-957b-e616a9e03de1" target="_blank">
+    <img 
+      src="https://github.com/user-attachments/assets/ec424154-e6aa-4578-957b-e616a9e03de1" 
+      width="600"
+    >
+  </a>
+</div>
+
+* Paso 3: Luego nos dirigimos a **Serial Monitor**.
+
+<div align="center">
+  <a href="https://github.com/user-attachments/assets/42944181-71ca-4c0c-86a9-1225174aeb32" target="_blank">
+    <img 
+      src="https://github.com/user-attachments/assets/42944181-71ca-4c0c-86a9-1225174aeb32" 
+      width="600"
+    >
+  </a>
+</div>
+
+* Paso 4: Verificamos que se muestre lo que generamos con el código que es la confirmación de la conexión con la red especifica que hicimos la configuración.
+
+<div align="center">
+  <a href="https://github.com/user-attachments/assets/2cf847ed-91a3-45b9-8791-a4a65b69fb66" target="_blank">
+    <img 
+      src="https://github.com/user-attachments/assets/2cf847ed-91a3-45b9-8791-a4a65b69fb66" 
+      width="600"
+    >
+  </a>
+</div>
+
+
 ## Configuración WIFI AZURE IoT Central
