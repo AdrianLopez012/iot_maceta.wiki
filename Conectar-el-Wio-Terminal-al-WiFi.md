@@ -126,7 +126,7 @@ void loop() {
 ## Conexión con red wifi disponible
 
 * Paso 1: Abrir el **IDE de Arduino** y nos dirigimos a **`File > New sketch`** y pegamos el siguiente código.
-```cpp
+```python
 #include "rpcWiFi.h" // Inclusión de la librería rpcWifi.h
 
 const char* ssid = "nombreDeTuRed";
