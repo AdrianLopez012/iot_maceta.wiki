@@ -43,6 +43,83 @@ Para tener la conectividad inalámbrica tendremos que instalar las bibliotecas n
 > Usted puede ir directamente a la sección de **Thema** debido a que las secciones de **Escaneo de redes wifi** y **Conexión con red wifi disponible** son partes informativas para que usted tenga en cuenta las funcionalidades de escaneo y conectividad que nos provee **Wio Terminal**.
 ***
 
-### Escaneo de redes wifi 🛎️
+### Escaneo de redes wifi 
+* Paso 1: Abrir el **IDE de Arduino** y nos dirigimos a **`File > New sketch`** y pegamos el siguiente código.
+```cpp
+#include "rpcWiFi.h" // Inclusión de la librería rpcWifi.h
 
+void setup() {
+    Serial.begin(115200); // 115200 en baudios.
+    while(!Serial); // Espera a que el puerto serial este listo.
+    delay(1000); // Buena práctica para que a pesar de que ya haya detectado el puerto serial disponible le añade un segundo adicional para que todo esté estable.
+
+    WiFi.mode(WIFI_STA); // (Importante) La opción de WIFI_STA pone a nuestro dispositivo en modo cliente(modo de estación).
+    WiFi.disconnect(); // Esta parte del comando es opcional pero lo sugiero porque se desconecta de otras redes previas que fueron utilizadas.
+    delay(100); // Breve espera para que el dispositivo procese la desconexión.
+
+    Serial.println("Configuración inicial lista!");
+}
+
+void loop() {
+    Serial.println("Iniciando proceso de escaneo");
+
+    // WiFi.scanNetworks inicia el escaneo de las redes y en "n" nos devuelve el total de redes encontradas.
+    int n = WiFi.scanNetworks();
+    Serial.println("Escaneo Terminado");
+    if (n == 0) {
+        Serial.println("No se encontraron redes");
+    } else {
+        Serial.print(n);
+        Serial.println(" Redes encontradas");
+        for (int i = 0; i < n; ++i) {
+            // Nos devuelve el nombres(SSID) y la intesidad de la señal(RSSI) de la red en posición "i"
+            Serial.print(i + 1);
+            Serial.print(": ");
+            Serial.print(WiFi.SSID(i));
+            Serial.print(" (");
+            Serial.print(WiFi.RSSI(i));
+            Serial.print(")");
+            Serial.println((WiFi.encryptionType(i) == WIFI_AUTH_OPEN) ? " " : "*"); // Determina si la red está protegida, red sin contraseña(WIFI_AUTH_OPEN) y para redes con contraseña(*)
+            delay(10); // Pausa para evitar la saturación del puerto serial
+        }
+    }
+    Serial.println("");
+
+    // Espera 5 segundos antes de repetir el escaneo.
+    delay(5000);
+}
+```
+
+* Paso 2: Luego de pegar el código verificamos que el dispositivo wio terminal esté seleccionado. Una vez esté lista la verificación le hacemos un click a **`Verify > Upload`**.
+
+<div align="center">
+  <a href="https://github.com/user-attachments/assets/ec424154-e6aa-4578-957b-e616a9e03de1" target="_blank">
+    <img 
+      src="https://github.com/user-attachments/assets/ec424154-e6aa-4578-957b-e616a9e03de1" 
+      width="600"
+    >
+  </a>
+</div>
+
+* Paso 3: Luego nos dirigimos a **Serial Monitor**.
+
+<div align="center">
+  <a href="https://github.com/user-attachments/assets/42944181-71ca-4c0c-86a9-1225174aeb32" target="_blank">
+    <img 
+      src="https://github.com/user-attachments/assets/42944181-71ca-4c0c-86a9-1225174aeb32" 
+      width="600"
+    >
+  </a>
+</div>
+
+* Paso 4: Verificamos que se muestre lo que generamos con el código que es la obtención de las redes de nuestro entorno.
+
+<div align="center">
+  <a href="https://github.com/user-attachments/assets/9d4bac5a-b8b2-49a9-9470-ceb37a5f361e" target="_blank">
+    <img 
+      src="https://github.com/user-attachments/assets/9d4bac5a-b8b2-49a9-9470-ceb37a5f361e" 
+      width="600"
+    >
+  </a>
+</div>
 
